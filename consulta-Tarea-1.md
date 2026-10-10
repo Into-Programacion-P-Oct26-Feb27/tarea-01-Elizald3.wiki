@@ -37,6 +37,15 @@
 * Ejemplo de uso: En automóviles para  programar sistemas electrónicos de los vehículos.
 * Nombre de la fuente:Workana
  * Enlace de la fuente: https://i.workana.com/glosario/que-es-c/
-#
+# HPH
+* Año de creación: 1939
+* Creador o institución: William Hewlett y David Packard
+* Para que fue creado? Para desarrollar instrumentos electrónicos de medición.
+* Característica principal: Fabricar equipos tecnológicos e informáticos.
+* Para que se utiliza actualmente? Para fabricar computadoras, impresoras y otros equipos tecnológicos.
+* se sigue utilizando actualmente? Sí. HP continúa siendo una marca de tecnología.
+* Ejemplo de uso: Utilizar una computadora HP para realizar tareas escolares. 
+* Nombre de la fuente: EAE
+* Enlace de la fuente: https://www.eaebarcelona.com/es/blog/que-es-php-y-para-que-sirve
 
 
