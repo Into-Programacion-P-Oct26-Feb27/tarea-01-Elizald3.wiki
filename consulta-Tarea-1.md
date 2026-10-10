@@ -31,11 +31,12 @@
 * Año de creacion:1979 
 * Creador: Bjarne StrousTrup
 * Para que fue creado: Para ampliar el lenguaje C incorporando características de programación orientada a objetos.
-* Caracteristica Principal: 
-* Para que es utilizado actualmente:
-* Se sigue utilizando actualmente? 
-* Ejemplo de uso: 
-* Nombre de la fuente:
- * Enlace de la fuente:
+* Caracteristica Principal: Es que es un lenguaje de programación multiparadigma, que permite programar usando programación orientada a objetos y programación estructurada.
+* Para que es utilizado actualmente:Para crear programas rápidos y efectivos, especialmente en videojuegos, robótica y sistemas informáticos.
+* Se sigue utilizando actualmente? Si 
+* Ejemplo de uso: En automóviles para  programar sistemas electrónicos de los vehículos.
+* Nombre de la fuente:Workana
+ * Enlace de la fuente: https://i.workana.com/glosario/que-es-c/
+#
 
 
